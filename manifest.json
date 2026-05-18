@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "网站访问排行榜",
+  "version": "1.0.0",
+  "description": "统计指定时间段内访问的网站排行榜，按顶级域名分组",
+  "permissions": ["history", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "网站访问排行榜"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>网站访问排行榜</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>网站访问排行榜</h1>
+    
+    <div class="time-selector">
+      <div class="time-group">
+        <label>开始时间:</label>
+        <input type="datetime-local" id="startTime">
+      </div>
+      <div class="time-group">
+        <label>结束时间:</label>
+        <input type="datetime-local" id="endTime">
+      </div>
+      <button id="queryBtn">查询</button>
+    </div>
+    
+    <div class="quick-buttons">
+      <button data-period="today">今天</button>
+      <button data-period="week">本周</button>
+      <button data-period="month">本月</button>
+      <button data-period="all">全部</button>
+    </div>
+    
+    <div class="summary" id="summary"></div>
+    
+    <div class="ranking-list" id="rankingList">
+      <div class="loading">点击查询按钮获取数据...</div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
