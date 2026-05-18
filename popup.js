@@ -14,8 +14,7 @@ function getPeriodDates(period) {
       startTime = weekStart.getTime();
       break;
     case 'month':
-      const monthStart = new Date(now);
-      monthStart.setMonth(now.getMonth() - 1);
+      const monthStart = new Date(now.getFullYear(), now.getMonth(), 1);
       startTime = monthStart.getTime();
       break;
     case 'all':
